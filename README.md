@@ -106,6 +106,41 @@ Template: [`fybm/templates/plan.md`](fybm/templates/plan.md)
 
 FYBM is plain Markdown. No build step. No premium tier. No “join the waitlist to install the anti-waitlist tool”.
 
+### Direct install with git clone
+
+```bash
+git clone https://github.com/vega4188/fuck-your-business-model.git
+cd fuck-your-business-model
+```
+
+Then copy the skill folder into wherever your agent loads skills from:
+
+```bash
+cp -R fybm /path/to/your/agent/skills/
+```
+
+Examples:
+
+```bash
+# Muse-style local skills folder
+mkdir -p ~/.muse/skills
+cp -R fybm ~/.muse/skills/
+
+# Generic project-local skills folder
+mkdir -p .agent/skills
+cp -R fybm .agent/skills/
+```
+
+Update later with:
+
+```bash
+cd fuck-your-business-model
+git pull
+cp -R fybm /path/to/your/agent/skills/
+```
+
+### Manual install
+
 1. Copy the [`fybm/`](fybm/) folder into the directory your agent loads skills from.
 2. If your agent has no skill directory, paste [`fybm/SKILL.md`](fybm/SKILL.md) into its system prompt or project instructions and keep [`fybm/templates/`](fybm/templates/) available as reference files.
 3. Give the agent web search / public-page browsing if you can. Without it, FYBM works on text you paste in and says so.
