@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo.png" alt="FYBM logo" width="220">
+
 ```text
 ███████╗██╗   ██╗██████╗ ███╗   ███╗
 ██╔════╝╚██╗ ██╔╝██╔══██╗████╗ ████║
